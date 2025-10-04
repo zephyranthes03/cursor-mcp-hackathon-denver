@@ -8,6 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+venv/
+env/
 
 # Tooling artifacts
 uv.lock
+
+# Temporary secret mappings (auto-generated, do not commit)
+.temp_secrets.json

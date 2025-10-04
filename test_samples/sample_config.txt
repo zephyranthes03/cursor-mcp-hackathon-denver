@@ -1,0 +1,17 @@
+# Sample Configuration File with Secrets
+
+# API Configuration
+api_endpoint = https://api.example.com
+api_key_hash = 5d41402abc4b2a76b9719d911017c592
+
+# Database Configuration
+db_host = localhost
+db_password_hash = 356a192b7913b04c54574d18c28d46e6395428ab
+
+# File Checksums
+important_file_sha256 = e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+backup_file_md5 = 098f6bcd4621d373cade4e832627b4f6
+
+# Notes
+# This file contains sample hash values for testing the redaction system.
+# Use this to demonstrate hide/restore functionality.
